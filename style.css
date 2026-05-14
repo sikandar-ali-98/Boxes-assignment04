@@ -1,0 +1,38 @@
+.para1{
+
+    width: 340px;
+    margin-left: 500px;
+    padding: 20px;
+    background: #fff;
+    border: 12px dotted orange ;
+    box-shadow: o o o 6px #ffd27f,
+    0 0 0 12px orangered;
+    text-align: center;
+    
+}
+h2{
+    font-size:24px;
+    margin: 15px 0;
+
+}
+.img img{
+    width: 100%;
+    text-align: center;
+    
+}
+body{
+    background-color: #eee;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.des{
+    height: 100px;
+    overflow-y: scroll;
+    text-align: left;
+    padding-right: 5px;
+    font-size: 15px;
+}
+.price{
+    margin-top: 15px;
+    font-size: 20px;
+    text-align: left;
+}
